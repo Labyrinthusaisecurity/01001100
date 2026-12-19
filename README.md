@@ -6,9 +6,9 @@ Description of Labyrinthus Platform
 <img width="500" height="145" alt="Labyrinthus 2D-1 large" src="https://github.com/user-attachments/assets/59d9afda-db0d-487b-b5ef-4c3a8089e9c6" />
 
 
-# Labyrinthus
+# Cybersecurity | Artificial Intelligence | Research
 
-**Cybersecurity | Artificial Intelligence | Research**
+****
 
 Protecting organizations through proactive security assessment, threat detection, and incident response.
 
